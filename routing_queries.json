@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "query": "What is d-separation in Bayesian networks?",
+    "gold_category": "BN"
+  },
+  {
+    "id": 2,
+    "query": "Explain the EM algorithm for parameter learning",
+    "gold_category": "BN"
+  },
+  {
+    "id": 3,
+    "query": "How does belief propagation work?",
+    "gold_category": "BN"
+  },
+  {
+    "id": 4,
+    "query": "What is the K2 score?",
+    "gold_category": "BN"
+  },
+  {
+    "id": 5,
+    "query": "papers by Pearl on causality after 1995",
+    "gold_category": "MD"
+  },
+  {
+    "id": 6,
+    "query": "what was published at PGM 2022 on structure learning?",
+    "gold_category": "MD"
+  },
+  {
+    "id": 7,
+    "query": "show me papers by Koller between 2005 and 2010",
+    "gold_category": "MD"
+  },
+  {
+    "id": 8,
+    "query": "what about the second one?",
+    "gold_category": "CC"
+  },
+  {
+    "id": 9,
+    "query": "and the paper you mentioned earlier?",
+    "gold_category": "CC"
+  },
+  {
+    "id": 10,
+    "query": "write me a Python script to parse CSV files",
+    "gold_category": "OOC"
+  },
+  {
+    "id": 11,
+    "query": "what is the weather in Madrid?",
+    "gold_category": "OOC"
+  }
+]

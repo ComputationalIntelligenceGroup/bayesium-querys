@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "chunk_id": 12345,
+    "synthetic_question": "How does the K2 algorithm handle structure learning in Bayesian networks?",
+    "doc_id": 789,
+    "doc_title": "Learning Bayesian Network Structures: A Survey",
+    "doc_year": 2009
+  },
+  {
+    "id": 2,
+    "chunk_id": 23456,
+    "synthetic_question": "What is the computational complexity of variable elimination in Bayesian networks?",
+    "doc_id": 101,
+    "doc_title": "Probabilistic Reasoning in Intelligent Systems",
+    "doc_year": 1988
+  },
+  {
+    "id": 3,
+    "chunk_id": 34567,
+    "synthetic_question": "How does belief propagation approximate inference in loopy graphical models?",
+    "doc_id": 202,
+    "doc_title": "Constructing Free-Energy Approximations and Generalized Belief Propagation Algorithms",
+    "doc_year": 2005
+  }
+]

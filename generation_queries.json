@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "query": "What is the K2 score and how is it used to learn Bayesian network structure?"
+  },
+  {
+    "id": 2,
+    "query": "Explain the BIC score for Bayesian network structure learning and write its formula"
+  },
+  {
+    "id": 3,
+    "query": "How does belief propagation work in Bayesian networks?"
+  },
+  {
+    "id": 4,
+    "query": "What is d-separation and why is it important for independence testing?"
+  },
+  {
+    "id": 5,
+    "query": "Trace the historical development of exact and approximate inference algorithms in Bayesian networks"
+  },
+  {
+    "id": 6,
+    "query": "Compare score-based and constraint-based methods for structure learning"
+  },
+  {
+    "id": 7,
+    "query": "What are the main approaches to parameter learning in Bayesian networks?"
+  },
+  {
+    "id": 8,
+    "query": "Explain the junction tree algorithm for exact inference"
+  },
+  {
+    "id": 9,
+    "query": "How does the EM algorithm work for learning Bayesian networks with latent variables?"
+  },
+  {
+    "id": 10,
+    "query": "What are dynamic Bayesian networks and how do they differ from standard Bayesian networks?"
+  }
+]

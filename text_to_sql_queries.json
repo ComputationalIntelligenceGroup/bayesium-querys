@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "query": "papers by Pearl on causality after 1995",
+    "gold_sql": "SELECT doc.id, doc.title, doc.year FROM doc JOIN doc_author ON doc.id = doc_author.doc_id JOIN author ON doc_author.author_id = author.id WHERE author.last_name = 'Pearl' AND doc.year > 1995 AND doc.title ILIKE '%causal%'",
+    "gold_result_count": 12
+  },
+  {
+    "id": 2,
+    "query": "what was published at PGM 2022 on structure learning?",
+    "gold_sql": "SELECT doc.id, doc.title, doc.year FROM doc WHERE doc.venue ILIKE '%PGM%' AND doc.year = 2022 AND (doc.title ILIKE '%structure learning%' OR doc.abstract ILIKE '%structure learning%')",
+    "gold_result_count": 8
+  },
+  {
+    "id": 3,
+    "query": "show me papers by Koller between 2005 and 2010",
+    "gold_sql": "SELECT doc.id, doc.title, doc.year FROM doc JOIN doc_author ON doc.id = doc_author.doc_id JOIN author ON doc_author.author_id = author.id WHERE author.last_name = 'Koller' AND doc.year >= 2005 AND doc.year <= 2010",
+    "gold_result_count": 5
+  },
+  {
+    "id": 4,
+    "query": "papers on approximate inference published at UAI",
+    "gold_sql": "SELECT doc.id, doc.title, doc.year FROM doc WHERE doc.venue ILIKE '%UAI%' AND (doc.title ILIKE '%approximate inference%' OR doc.abstract ILIKE '%approximate inference%')",
+    "gold_result_count": 23
+  },
+  {
+    "id": 5,
+    "query": "recent papers on Markov chain Monte Carlo from 2020 onwards",
+    "gold_sql": "SELECT doc.id, doc.title, doc.year FROM doc WHERE doc.year >= 2020 AND (doc.title ILIKE '%MCMC%' OR doc.title ILIKE '%Markov chain Monte Carlo%' OR doc.abstract ILIKE '%MCMC%')",
+    "gold_result_count": 15
+  }
+]
